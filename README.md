@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Hi, I'm Zhyrel Shan! I make games, teach phones to guess doodles, and count every peso.">
+  <img src="./assets/header-light.svg" alt="Hi, I'm Zhyrel Shan!">
 </picture>
 
 I'm Zhyrel Shan Bangnan, a software developer based in Baguio City, Philippines. Aside from my game development and machine learning training experience in my full-time job, I also build apps as side projects to learn more and to practice.
