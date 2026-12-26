@@ -14,10 +14,10 @@ I'm Zhyrel Shan Bangnan, a developer based in Baguio City, Philippines. Aside fr
 *August 2025 – Present · Baguio City, Philippines*
 
 <p>
-  <img src="./assets/MainMenu.jpeg" width="32%" alt="Main Menu">
-  <img src="./assets/Arm Wrestling.jpeg" width="32%" alt="Arm Wrestling">
-  <img src="./assets/Tug of War.jpeg" width="32%" alt="Tug of War">
-  <img src="./assets/Kadang Kadang.jpeg" width="32%" alt="Kadang Kadang">
+  <img src="./assets/MainMenu.jpeg" width="25%" alt="Main Menu">
+  <img src="./assets/Arm Wrestling.jpeg" width="25%" alt="Arm Wrestling">
+  <img src="./assets/Tug of War.jpeg" width="25%" alt="Tug of War">
+  <img src="./assets/Kadang Kadang.jpeg" width="25%" alt="Kadang Kadang">
 </p>
 
 I am a Project Technical Assistant V on **Digitalization of Cordilleran Traditional Sports Games (TSG) with AI Analytics**: a ₱9.9M project funded by DOST-PCIEERD. It aims to digitalize the traditional sports and games of the Cordillera Administrative Region (CAR) to preserve culture and create a unique digital learning experience. My role is to design and develop an educational mobile game that would feature these TSGs as well as train and deploy a machine-learning-powered feature that personalizes the learning experience of the players based on their player behavior.
