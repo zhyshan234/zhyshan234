@@ -10,14 +10,17 @@ I'm Zhyrel Shan Bangnan, a developer based in Baguio City, Philippines. Aside fr
   <img src="./assets/work-light.svg" alt="My day job">
 </picture>
 
-### Game Developer & ML Data Engineer · University of the Cordilleras
+### Project Technical Assistant V (Game Developer & ML Data Engineer) · University of the Cordilleras
 *August 2025 – Present · Baguio City, Philippines*
 
-<picture>
-  <img src="./assets/MainMenu.jpeg" alt="Main Menu">
-</picture>
+<p>
+  <img src="./assets/MainMenu.jpeg" width="32%" alt="Main Menu">
+  <img src="./assets/Arm Wrestling.jpeg" width="32%" alt="Arm Wrestling">
+  <img src="./assets/Tug of War.jpeg" width="32%" alt="Tug of War">
+  <img src="./assets/Kadang Kadang.jpeg" width="32%" alt="Kadang Kadang">
+</p>
 
-**Digitalization of Cordilleran Traditional Sports Games (TSG) with AI Analytics** is a ₱9.9M project funded by DOST-PCIEERD. It aims to digitalize the traditional sports and games of the Cordillera Administrative Region (CAR) to preserve culture and create a unique digital learning experience.
+I am a Project Technical Assistant V on **Digitalization of Cordilleran Traditional Sports Games (TSG) with AI Analytics**: a ₱9.9M project funded by DOST-PCIEERD. It aims to digitalize the traditional sports and games of the Cordillera Administrative Region (CAR) to preserve culture and create a unique digital learning experience. My role is to design and develop an educational mobile game that would feature these TSGs as well as train and deploy a machine-learning-powered feature that personalizes the learning experience of the players based on their player behavior.
 
 - Built the Unity minigames, featuring Cordilleran TSGs: Arm Wrestling, Tug of War, and Kadang-Kadang (Stilt Racing).
 - Designed the data collection pipeline: in-game telemetry, post-match surveys, A/B version testing, and performance logging. It uploads to Google Sheets through Google Apps Script.
@@ -55,15 +58,25 @@ We are currently collecting dataset to train the machine learning model to be us
 <sub>Doodles from Google's <a href="https://github.com/googlecreativelab/quickdraw-dataset">Quick, Draw! dataset</a>, CC BY 4.0.</sub>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+  <img src="./assets/languages-light.svg" alt="Languages I know">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-list-dark.svg">
+  <img src="./assets/languages-list-light.svg" alt="Java, Python, C#, Kotlin">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
   <img src="./assets/tools-light.svg" alt="What I build with">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" alt="Unity, Kotlin, Compose, Python, TensorFlow Lite, Git">
+  <img src="./assets/stack-light.svg" alt="Unity, Android, Compose, TensorFlow Lite, Gradle, Git">
 </picture>
-<br><br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg">
   <img src="./assets/now-light.svg" alt="Say hi">
