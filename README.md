@@ -3,9 +3,7 @@
   <img src="./assets/header-light.svg" alt="Hi, I'm Zhyrel Shan!">
 </picture>
 
-I'm Zhyrel Shan Bangnan, a software developer based in Baguio City, Philippines. Aside from my game development and machine learning training experience in my full-time job, I also build apps as side projects to learn more and to practice.
-
-My app source code is private. Each project below has a public case study with screenshots, a demo and the architecture.
+I'm Zhyrel Shan Bangnan, a developer based in Baguio City, Philippines. Aside from my game development and machine learning training experience in my full-time job, I also build apps as side projects to learn more and to practice.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
@@ -15,12 +13,18 @@ My app source code is private. Each project below has a public case study with s
 ### Game Developer & ML Data Engineer · University of the Cordilleras
 *August 2025 – Present · Baguio City, Philippines*
 
+<picture>
+  <img src="./assets/MainMenu.jpeg" alt="Main Menu">
+</picture>
+
 **Digitalization of Cordilleran Traditional Sports Games (TSG) with AI Analytics** is a ₱9.9M project funded by DOST-PCIEERD. It aims to digitalize the traditional sports and games of the Cordillera Administrative Region (CAR) to preserve culture and create a unique digital learning experience.
 
-- Built the Unity minigames, featuring Cordilleran TSGs: Arm Wrestling, Tug of War, and Kadang-Kadang or Stilt Racing.
+- Built the Unity minigames, featuring Cordilleran TSGs: Arm Wrestling, Tug of War, and Kadang-Kadang (Stilt Racing).
 - Designed the data collection pipeline: in-game telemetry, post-match surveys, A/B version testing, and performance logging. It uploads to Google Sheets through Google Apps Script.
 - Planned the ML methodology for level recommendation and difficulty tuning from collected player data, and wrote the tuning and analysis scripts in Python.
 - Shipped Android and WebGL builds for alpha testing and field data collection.
+
+We are currently collecting dataset to train the machine learning model to be used in the mobile game. Join as our tester!
 
 [Releases](https://github.com/zhyshan234/cordilleratsgdatacollection-releases)
 
@@ -37,8 +41,6 @@ My app source code is private. Each project below has a public case study with s
       </a>
       <h3>Trackching</h3>
       <p>Offline personal finance tracker for Android. Tracks spending, accounts, credit and IOUs. Kotlin Multiplatform, Compose.</p>
-      <a href="https://github.com/zhyshan234/trackching-showcase">Case study</a> ·
-      Coming soon to Google Play
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/zhyshan234/draw-v-draw-showcase">
@@ -46,7 +48,6 @@ My app source code is private. Each project below has a public case study with s
       </a>
       <h3>Draw v Draw</h3>
       <p>Two players race to draw the same thing on one phone, and an on-device model picks the winner. Demo app works, game in progress. Kotlin, Compose, TensorFlow Lite.</p>
-      <a href="https://github.com/zhyshan234/draw-v-draw-showcase">Case study</a>
     </td>
   </tr>
 </table>
@@ -62,7 +63,7 @@ My app source code is private. Each project below has a public case study with s
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <img src="./assets/stack-light.svg" alt="Unity, Kotlin, Compose, Python, TensorFlow Lite, Git">
 </picture>
-
+<br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg">
   <img src="./assets/now-light.svg" alt="Say hi">
