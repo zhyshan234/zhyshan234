@@ -54,6 +54,18 @@ We are currently collecting dataset to train the machine learning model to be us
       <sub>Doodles from Google's <a href="https://github.com/googlecreativelab/quickdraw-dataset">Quick, Draw! dataset</a>, CC BY 4.0.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zhyshan234/ResumeAgad">
+        <img src="./assets/resumeagad.png" alt="ResumeAgad showing resume sections on the left and a sample resume on the right">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ResumeAgad</h3>
+      <p>Free Windows app that helps job hunters make a resume for each job they apply for. Save your information once, choose what each resume shows, and export it as a PDF. Works offline. Early version. C#, .NET, WPF.</p>
+      <a href="https://github.com/zhyshan234/ResumeAgad">Source code</a> · <a href="https://github.com/zhyshan234/ResumeAgad/releases/latest">Download for Windows</a>
+    </td>
+  </tr>
 </table>
 
 <picture>
