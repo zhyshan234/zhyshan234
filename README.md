@@ -42,6 +42,18 @@ We are currently collecting dataset to train the machine learning model to be us
   <img src="./assets/projects-light.svg" alt="My Projects">
 </picture>
 
+<a href="https://github.com/zhyshan234/cordilleratsgdatacollection-releases"><img src="./assets/photo-cordillerantsg.png" align="left" width="36%" alt="Taped photo of the Kadang-Kadang stilt race in CordilleranTSG"></a>
+<br>
+<h3>CordilleranTSG</h3>
+<p>Mobile game that brings Cordilleran traditional sports to your phone: Arm Wrestling, Tug of War and Kadang-Kadang stilt racing. Now in a research beta that collects gameplay data to train an adaptive difficulty model. Unity, C#, Google Apps Script, Python.</p>
+<a href="https://github.com/zhyshan234/cordilleratsgdatacollection-releases">Releases</a> · <a href="https://github.com/zhyshan234/cordilleratsgdatacollection-releases/releases/latest">Download for Android</a>
+<br clear="left">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <img src="./assets/divider-light.svg" alt="">
+</picture>
+
 <a href="https://github.com/zhyshan234/trackching-showcase"><img src="./assets/photo-trackching.png" align="left" width="36%" alt="Taped photo of the Trackching home and categories screens"></a>
 <br>
 <h3>Trackching</h3>
