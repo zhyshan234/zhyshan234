@@ -3,6 +3,8 @@
   <img src="./assets/header-light.svg" alt="Hi, I'm Zhyrel Shan!">
 </picture>
 
+<img src="https://komarev.com/ghpvc/?username=zhyshan234&label=Profile+views&style=flat-square&color=8250df" alt="Profile views">
+
 I'm Zhyrel Shan Bangnan, a BS in Computer Science graduate and a developer based in Baguio City, Philippines. Aside from my game development and machine learning training experience in my full-time job, I also build apps as side projects to learn more and to practice.
 
 <picture>
@@ -10,7 +12,7 @@ I'm Zhyrel Shan Bangnan, a BS in Computer Science graduate and a developer based
   <img src="./assets/work-light.svg" alt="My day job">
 </picture>
 
-### Project Technical Assistant V (Game Developer & ML Data Engineer) · University of the Cordilleras
+### Project Technical Assistant V (Game Developer & ML Engineer) · University of the Cordilleras
 *August 2025 – Present · Baguio City, Philippines*
 
 <p>
@@ -81,5 +83,3 @@ We are currently collecting dataset to train the machine learning model to be us
 </picture>
 
 📧 [zhyrelshan.bangnan@gmail.com](mailto:zhyrelshan.bangnan@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/zhyrel-shan-bangnan/)
-
-<img src="https://komarev.com/ghpvc/?username=zhyshan234&label=Profile+views&style=flat-square&color=8250df" alt="Profile views">
