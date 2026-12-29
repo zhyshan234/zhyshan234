@@ -74,7 +74,7 @@ We are currently collecting dataset to train the machine learning model to be us
 **Languages:** <kbd>Java</kbd> <kbd>Python</kbd> <kbd>C#</kbd> <kbd>Kotlin</kbd>
 
 **Tools:** <kbd>Unity</kbd> <kbd>Android</kbd> <kbd>Jetpack Compose</kbd> <kbd>Kotlin Multiplatform</kbd> <kbd>.NET / WPF</kbd> <kbd>TensorFlow Lite</kbd> <kbd>Git</kbd>
-<br><br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg">
   <img src="./assets/now-light.svg" alt="Say hi">
@@ -82,4 +82,4 @@ We are currently collecting dataset to train the machine learning model to be us
 
 📧 [zhyrelshan.bangnan@gmail.com](mailto:zhyrelshan.bangnan@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/zhyrel-shan-bangnan/)
 
-<img src="https://komarev.com/ghpvc/?username=zhyshan234&label=Profile+views&color=8250df&style=flat-square" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=zhyshan234&label=Profile+views&style=flat-square&color=8250df" alt="Profile views">
