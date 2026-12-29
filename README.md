@@ -14,7 +14,7 @@ I'm Zhyrel Shan Bangnan, a BS in Computer Science graduate and a developer based
 
 **Languages:** <kbd>Java</kbd> <kbd>Python</kbd> <kbd>C#</kbd> <kbd>Kotlin</kbd> <kbd>SQL</kbd>
 
-**Tools:** **Tools:** <kbd>Unity</kbd> <kbd>Android Studio</kbd> <kbd>Jetpack Compose</kbd> <kbd>Kotlin Multiplatform</kbd> <kbd>.NET / WPF</kbd> <kbd>TensorFlow Lite</kbd> <kbd>SQLite</kbd> <kbd>Git</kbd>
+**Tools:** <kbd>Unity</kbd> <kbd>Android Studio</kbd> <kbd>Jetpack Compose</kbd> <kbd>Kotlin Multiplatform</kbd> <kbd>.NET / WPF</kbd> <kbd>TensorFlow Lite</kbd> <kbd>SQLite</kbd> <kbd>Git</kbd>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg">
@@ -50,7 +50,7 @@ We are currently collecting dataset to train the machine learning model to be us
 <a href="https://github.com/zhyshan234/cordilleratsgdatacollection-releases"><img src="./assets/photo-cordillerantsg.png" align="left" width="36%" alt="Taped photo of CordilleranTSG with Arm Wrestling, Tug of War and Kadang-Kadang shots inside"></a>
 <br>
 <h3>Cordilleran TSG</h3>
-<p>Android mobile game that brings the traditional sports and games (Arm Wrestling, Tug of War, and Kadang-Kadang/Stilt Racing of the Cordillera region, Philippines to your phone while also utilizing machine learning to personalize player experience. Also, Unity, C#, Python, LiteRT, and Google Apps Script.</p>
+<p>Android mobile game that brings the traditional sports and games (Arm Wrestling, Tug of War, and Kadang-Kadang/Stilt Racing) of the Cordillera region, Philippines to your phone while also utilizing machine learning to personalize player experience. Also, Unity, C#, Python, LiteRT, and Google Apps Script.</p>
 <a href="https://github.com/zhyshan234/cordilleratsgdatacollection-releases">Releases</a> · <a href="https://github.com/zhyshan234/cordilleratsgdatacollection-releases/releases/latest">Download for Android (Currently on Data Collection Phase)</a>
 <br clear="left">
  
@@ -89,3 +89,15 @@ We are currently collecting dataset to train the machine learning model to be us
 <p>Two players race to draw the same thing on one phone, and an on-device model picks the winner. Demo app works, game in progress. Kotlin, Compose, TensorFlow Lite.</p>
 <sub>Doodles from Google's <a href="https://github.com/googlecreativelab/quickdraw-dataset">Quick, Draw! dataset</a>, CC BY 4.0.</sub>
 <br clear="left">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <img src="./assets/divider-light.svg" alt="">
+</picture>
+
+<img src="./assets/lengua-para-diablo.gif" align="left" width="36%" alt="Clip of Lengua Para Diablo: the title screen, Papa and Mama arguing, and the girl waking up on a strange road">
+<br>
+<h3>Lengua Para Diablo Game Adaptation (School Project)</h3>
+<p>A point-and-click visual novel game I made for our "21st Century Literature of the Philippines and the World" class in high school (2021), built entirely in PowerPoint. Adapted from an excerpt of Merlinda Bobis's novel <i>Banana Heart Summer</i>.</p>
+<br clear="left">
+
