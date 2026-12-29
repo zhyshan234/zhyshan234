@@ -7,6 +7,10 @@
 
 I'm Zhyrel Shan Bangnan, a BS in Computer Science graduate and a developer based in Baguio City, Philippines. Aside from my game development and machine learning training experience in my full-time job, I also build apps as side projects to learn more and to practice.
 
+**Languages:** <kbd>Java</kbd> <kbd>Python</kbd> <kbd>C#</kbd> <kbd>Kotlin</kbd> <kbd>SQL</kbd>
+
+**Tools:** **Tools:** <kbd>Unity</kbd> <kbd>Android Studio</kbd> <kbd>Jetpack Compose</kbd> <kbd>Kotlin Multiplatform</kbd> <kbd>.NET / WPF</kbd> <kbd>TensorFlow Lite</kbd> <kbd>SQLite</kbd> <kbd>Git</kbd>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
   <img src="./assets/work-light.svg" alt="My day job">
@@ -42,6 +46,7 @@ We are currently collecting dataset to train the machine learning model to be us
 <br>
 <h3>Trackching</h3>
 <p>Offline personal finance tracker for Android. Tracks spending, accounts, credit and IOUs. Kotlin Multiplatform, Compose.</p>
+<a href="https://github.com/zhyshan234/trackching-showcase">Showcase</a>
 <br clear="left">
 
 <picture>
@@ -72,10 +77,6 @@ We are currently collecting dataset to train the machine learning model to be us
   <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
   <img src="./assets/toolbox-light.svg" alt="My toolbox">
 </picture>
-
-**Languages:** <kbd>Java</kbd> <kbd>Python</kbd> <kbd>C#</kbd> <kbd>Kotlin</kbd>
-
-**Tools:** <kbd>Unity</kbd> <kbd>Android</kbd> <kbd>Jetpack Compose</kbd> <kbd>Kotlin Multiplatform</kbd> <kbd>.NET / WPF</kbd> <kbd>TensorFlow Lite</kbd> <kbd>Git</kbd>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg">
