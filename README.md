@@ -31,16 +31,11 @@ I'm Zhyrel Shan Bangnan, a BS in Computer Science graduate and a developer based
 ### Project Technical Assistant V (Game Developer & ML Engineer) · University of the Cordilleras
 *August 2025 – Present · Baguio City, Philippines*
 
-I am a Project Technical Assistant V on **Digitalization of Cordilleran Traditional Sports Games (TSG) with AI Analytics**: a ₱9.9M project funded by DOST-PCIEERD. The project aims to digitalize the traditional sports and games of the Cordillera Administrative Region (CAR) to preserve culture and create a unique digital learning experience by utilizing machine learning integration in the game. My role is to design and develop an educational mobile game that would feature these TSGs as well as train and deploy a machine-learning-powered feature that personalizes the learning experience of the players based on their player behavior.
+I design and develop an educational Unity game that brings traditional Cordilleran sports to mobile, for a ₱9.9M project funded by DOST-PCIEERD.
 
-- Built the Unity minigames, featuring Cordilleran TSGs: Arm Wrestling, Tug of War, and Kadang-Kadang (Stilt Racing).
-- Designed the data collection pipeline: in-game telemetry, post-match surveys, A/B version testing, and performance logging. It uploads to Google Sheets through Google Apps Script.
-- Planned the ML methodology for level recommendation and difficulty tuning from collected player data, and wrote the tuning and analysis scripts in Python.
-- Shipped Android and WebGL builds for alpha testing and field data collection.
-
-We are currently collecting dataset to train the machine learning model to be used in the mobile game. Join as our tester!
-
-[Releases](https://github.com/zhyshan234/cordilleratsgdatacollection-releases)
+- Built three minigames: Arm Wrestling, Tug of War and Kadang-Kadang (stilt racing).
+- Designed the data collection pipeline: in-game telemetry, surveys and A/B testing.
+- Planned the machine learning approach for personalizing difficulty, with data collection now under way.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
