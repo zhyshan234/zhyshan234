@@ -32,61 +32,48 @@ We are currently collecting dataset to train the machine learning model to be us
 [Releases](https://github.com/zhyshan234/cordilleratsgdatacollection-releases)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/apps-dark.svg">
-  <img src="./assets/apps-light.svg" alt="My apps">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+  <img src="./assets/projects-light.svg" alt="My Projects">
 </picture>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zhyshan234/trackching-showcase">
-        <img src="./assets/trackching.png" alt="Trackching home and categories screens">
-      </a>
-      <h3>Trackching</h3>
-      <p>Offline personal finance tracker for Android. Tracks spending, accounts, credit and IOUs. Kotlin Multiplatform, Compose.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zhyshan234/draw-v-draw-showcase">
-        <img src="./assets/draw-v-draw.png" alt="Draw v Draw demo app guessing a car and a bicycle">
-      </a>
-      <h3>Draw v Draw</h3>
-      <p>Two players race to draw the same thing on one phone, and an on-device model picks the winner. Demo app works, game in progress. Kotlin, Compose, TensorFlow Lite.</p>
-      <sub>Doodles from Google's <a href="https://github.com/googlecreativelab/quickdraw-dataset">Quick, Draw! dataset</a>, CC BY 4.0.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/zhyshan234/ResumeAgad">
-        <img src="./assets/resumeagad.png" alt="ResumeAgad showing resume sections on the left and a sample resume on the right">
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ResumeAgad</h3>
-      <p>Free Windows app that helps job hunters make a resume for each job they apply for. Save your information once, choose what each resume shows, and export it as a PDF. Works offline. Early version. C#, .NET, WPF.</p>
-      <a href="https://github.com/zhyshan234/ResumeAgad">Source code</a> · <a href="https://github.com/zhyshan234/ResumeAgad/releases/latest">Download for Windows</a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/zhyshan234/trackching-showcase"><img src="./assets/photo-trackching.png" align="left" width="36%" alt="Taped photo of the Trackching home and categories screens"></a>
+<br>
+<h3>Trackching</h3>
+<p>Offline personal finance tracker for Android. Tracks spending, accounts, credit and IOUs. Kotlin Multiplatform, Compose.</p>
+<br clear="left">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-  <img src="./assets/languages-light.svg" alt="Languages I know">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <img src="./assets/divider-light.svg" alt="">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-list-dark.svg">
-  <img src="./assets/languages-list-light.svg" alt="Java, Python, C#, Kotlin">
-</picture>
-<br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
-  <img src="./assets/tools-light.svg" alt="What I build with">
-</picture>
+<a href="https://github.com/zhyshan234/draw-v-draw-showcase"><img src="./assets/photo-draw-v-draw.png" align="left" width="36%" alt="Taped photo of the Draw v Draw demo app guessing a car and a bicycle"></a>
+<br>
+<h3>Draw v Draw</h3>
+<p>Two players race to draw the same thing on one phone, and an on-device model picks the winner. Demo app works, game in progress. Kotlin, Compose, TensorFlow Lite.</p>
+<sub>Doodles from Google's <a href="https://github.com/googlecreativelab/quickdraw-dataset">Quick, Draw! dataset</a>, CC BY 4.0.</sub>
+<br clear="left">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" alt="Unity, Android, Kotlin Multiplatform, Jetpack Compose, TensorFlow Lite, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <img src="./assets/divider-light.svg" alt="">
 </picture>
+
+<a href="https://github.com/zhyshan234/ResumeAgad"><img src="./assets/photo-resumeagad.png" align="left" width="36%" alt="Taped photo of ResumeAgad with resume sections and a sample resume"></a>
+<br>
+<h3>ResumeAgad</h3>
+<p>Free Windows app that helps job hunters make a resume for each job they apply for. Works offline. Early version. C#, .NET, WPF.</p>
+<a href="https://github.com/zhyshan234/ResumeAgad">Source code</a> · <a href="https://github.com/zhyshan234/ResumeAgad/releases/latest">Download for Windows</a>
+<br clear="left">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg">
+  <img src="./assets/toolbox-light.svg" alt="My toolbox">
+</picture>
+
+**Languages:** <kbd>Java</kbd> <kbd>Python</kbd> <kbd>C#</kbd> <kbd>Kotlin</kbd>
+
+**Tools:** <kbd>Unity</kbd> <kbd>Android</kbd> <kbd>Jetpack Compose</kbd> <kbd>Kotlin Multiplatform</kbd> <kbd>.NET / WPF</kbd> <kbd>TensorFlow Lite</kbd> <kbd>Git</kbd>
 <br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg">
@@ -94,3 +81,5 @@ We are currently collecting dataset to train the machine learning model to be us
 </picture>
 
 📧 [zhyrelshan.bangnan@gmail.com](mailto:zhyrelshan.bangnan@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/zhyrel-shan-bangnan/)
+
+<img src="https://komarev.com/ghpvc/?username=zhyshan234&label=Profile+views&color=8250df&style=flat-square" alt="Profile views">
